@@ -3,7 +3,7 @@ El espacio y el tiempo no están ahí, firmes, como un fondo.
 Se doblan.
 Se curvan cuando hay masa.
 
-Eso lo escribió Albert Einstein hace más de un siglo,
+Eso lo escribió Einstein hace más de un siglo, **corregir estilo
 y todavía seguimos tratando de entenderlo.
 
 Un planeta no gira porque algo lo jale,
